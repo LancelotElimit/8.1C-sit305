@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue_100">#D9ECFF</color>
+    <color name="blue_200">#A9D2FF</color>
+    <color name="blue_300">#6EA8DE</color>
+    <color name="blue_500">#2F80ED</color>
+    <color name="blue_600">#1565C0</color>
+    <color name="blue_700">#0D47A1</color>
+    <color name="blue_900">#09264A</color>
+    <color name="bot_bubble">#FFFFFFFF</color>
+    <color name="user_bubble">#1565C0</color>
+    <color name="muted_text">#607D9A</color>
+</resources>
